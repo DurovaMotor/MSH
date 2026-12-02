@@ -5,20 +5,36 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
   <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ff0000">
+  <meta name="application-version" content="1.1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self' https://api.country.is; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>MSH</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" type="module"></script>
+  <link id="app-styles" rel="stylesheet" href="./style.c6f4895d38cb.css">
+  <script src="./boot.js" type="module"></script>
 </head>
 <body>
+  <section id="splash" class="splash" role="status" aria-label="Durova Genuine Parts. Opening MSH.">
+    <div class="splash-grid" aria-hidden="true"></div>
+    <div class="splash-content">
+      <p class="splash-kicker">Durova Genuine Parts</p>
+      <div class="splash-emblem" aria-hidden="true">
+        <div class="splash-orbit"></div>
+        <div class="splash-panel"><img src="./durova-logo.1e61ddf3e924.png" alt="" width="2048" height="2048" draggable="false"></div>
+      </div>
+      <h1 class="splash-title">MSH</h1>
+      <p class="splash-subtitle">Product Catalogue</p>
+      <div class="splash-progress" aria-hidden="true"><span></span></div>
+      <span class="splash-version">v1.1.0</span>
+    </div>
+  </section>
   <main id="viewport" aria-label="MSH read-only document" tabindex="0" hidden>
     <div id="surface"><div id="sheet" role="img" aria-label="Read-only worksheet"></div></div>
   </main>
   <div id="message" role="status" aria-live="polite"><p id="message-text">Loading…</p><button id="retry" type="button" hidden>Retry</button></div>
   <nav id="zoom-tools" aria-label="Document zoom" hidden>
-    <span class="brand">MSH</span>
+    <span class="identity"><span class="brand">MSH</span><span id="site-version" class="version" aria-label="Website version">v1.1.0</span></span>
     <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button>
     <button id="zoom-reset" type="button" aria-label="Reset zoom to 100 percent" title="Reset zoom">100%</button>
     <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button>
