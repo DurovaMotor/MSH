@@ -1,0 +1,25 @@
+:root{font-family:Arial,Helvetica,sans-serif;color:#111;background:#f2f3f5;color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
+[hidden]{display:none!important}
+#viewport{position:absolute;inset:0;overflow:auto;touch-action:pan-x pan-y pinch-zoom;outline:none;background:#f2f3f5}
+#surface{position:relative;min-width:100%;padding-bottom:82px;overflow:hidden}
+#sheet{transform-origin:top left;background:#fff;position:relative}
+.tile{position:relative;overflow:hidden;background:#fff}
+canvas{position:absolute;inset:0;display:block;pointer-events:none;width:100%;height:100%;-webkit-user-select:none;user-select:none}
+.tile-error{display:grid;place-items:center;width:100%;height:100%;background:#f6f6f6;color:#555;font-size:1rem}
+.tile-error button{padding:10px 16px}
+#message{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f2f3f5;font-size:1rem;padding:28px;text-align:center}
+#message-text{margin:0;line-height:1.5}
+#retry{margin-top:18px;border:1px solid #c9cbd0;border-radius:6px;background:white;padding:9px 18px;font:inherit;cursor:pointer}
+#zoom-tools{position:fixed;z-index:5;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:4px;padding:5px;border:1px solid #dadde2;border-radius:10px;background:#ffffffed;box-shadow:0 3px 16px #00000012;backdrop-filter:blur(12px)}
+.brand{font-size:.875rem;font-weight:700;letter-spacing:.03em;margin:0 10px}
+#zoom-tools button{border:0;border-radius:6px;background:transparent;color:#20242a;cursor:pointer;min-width:40px;height:38px;font:400 1rem Arial,Helvetica,sans-serif}
+#zoom-tools button:hover{background:#eef0f3}
+#zoom-tools button:focus-visible,#retry:focus-visible{outline:2px solid #3b6fb6;outline-offset:1px}
+#zoom-tools button:disabled{opacity:.3;cursor:default}
+#zoom-reset{min-width:64px!important;font-size:.875rem!important;font-variant-numeric:tabular-nums}
+.noscript{position:fixed;z-index:10;inset:0;background:#f2f3f5;display:grid;place-items:center;margin:0;padding:24px;font-size:1rem}
+@media(max-width:480px){#zoom-tools{right:12px;bottom:max(12px,env(safe-area-inset-bottom))}.brand{margin:0 6px}}
+@media print{body>*{display:none!important}body::after{content:"Printing is unavailable.";display:block;font:16px Arial;padding:30px}}
